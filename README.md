@@ -5,7 +5,7 @@ Bengaluru · Co-founder & CTO at Samekar · I build things right after something
 Shipped two consumer products to 110K+ people. Still build a new tool every time something bugs me.
 
 ### Start here
-- **[Digveda](https://www.digveda.com)**: book a pandit, get your Kundli. 80K+ users in 10 months, 100K+ downloads on Google Play.
+- **[Digveda](https://www.digveda.com)**: I started it. Book a pandit, get your Kundli. We grew it to 80K+ users in 10 months, with 100K+ downloads on Google Play.
 - **[Waitkyu](https://waitkyu.com)**: skip the line, wait from anywhere. 30,000+ people and counting. I led the dev team.
 - **[lantern](https://github.com/e7nt/lantern)**: understand the code before you change it. An AI coding environment that doesn't take your keyboard away.
 - **[mileage](https://github.com/e7nt/mileage)**: a fuel gauge for your AI quotas, right in the Mac menu bar.
