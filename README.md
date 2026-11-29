@@ -26,6 +26,7 @@ Shipped two consumer products to 110K+ people. Still build a new tool every time
 - **Aerier**: tried to build holograms of real people. Holograms remain unsolved. Optimism remains intact.
 
 ### Beliefs
+- Tech is a tool, not the goal. What matters is the value people get, and that can come from design, from smoother operations, or from code.
 - I care about craft. I only want to ship things I'm proud of.
 - "Perfection is achieved when there is nothing left to take away." — Antoine de Saint-Exupéry. So I build the few things that matter and cut the rest.
 - "If you no longer go for a gap that exists, you are no longer a racing driver." — Ayrton Senna. Same with problems and businesses: if there's a gap, go for it. But race clean. Win without hurting the people around you.
